@@ -13,10 +13,10 @@ on [make.fun](https://make.fun).
 
 **$47,500**
 
-After the $40,843 capitulation low on 5 December, the +8.65% reversal on
-6 December reclaimed $46,000 and held it on every hourly dip, so the bounce
-edges just past the $47,313 high and consolidates into the close, well short
-of the $50,000 level.
+The $40,843 capitulation low on 5 December and the +8.65% reversal on
+6 December reclaimed $46,000 and held every hourly dip, so the bounce
+edges past the $47,313 high and consolidates into the close, well short
+of $50,000.
 
 ## Basis (checked live, 7 Dec ~04:00 WIB)
 
@@ -30,7 +30,9 @@ of the $50,000 level.
 
 ## Files
 
-- `prediction.txt` — the entry: one exact price plus one sentence of reasoning
+- `main.ts` — the entry program (Node 22, standard library only): writes the
+  prediction (one exact price plus one sentence of reasoning) to
+  `$MAKEFUN_OUTPUT_DIR/entry.txt` (`/output/entry.txt` in the grader)
 - `LICENSE` — MIT
 
 ## License
